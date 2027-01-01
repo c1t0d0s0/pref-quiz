@@ -201,7 +201,7 @@ onBeforeUnmount(() => stopConfetti());
   </main>
 
   <footer class="app-footer">
-    <p>© 2026 c1t0d0s0</p>
+    <p>© 2026-2027 c1t0d0s0</p>
   </footer>
 
   <canvas id="confetti-canvas" ref="confetti"></canvas>
